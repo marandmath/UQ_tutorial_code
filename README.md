@@ -67,10 +67,10 @@ BibTeX Entry:
   ISSN = "1088-9477",
   publisher = "American Mathematical Society (AMS)",
   volume = "72",
-  number = "03",
+  number = "3",
   pages = "250-260",
   year = "2025",
-  month = "March",
+  month = Mar,
   DOI = "10.1090/noti3120",
   URL = "http://dx.doi.org/10.1090/noti3120"
 }
